@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-213345-F78B-GiniPureTraceNorm",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f109bf3554961379086da81442bf0d30774433e5c1226d1e3ee5393f6300f867",
+      "source": {
+        "revision": "9cd04bd2315600456c897954716823ba67ad417d",
+        "path": "README.md",
+        "sha256": "c110c82df196c1458375ce2d5158c1fceb7f974511cfc659799ad0b22d2e4ca3",
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 5, Section III, Equation 24, pure-state trace norm identity",
+        "prior_credit": "Yang, Xu, Fei and Luo state both standard trace-norm identities in Equation 24 without their derivation. The standard Schmidt-basis derivation gives partial-transpose diagonal probabilities and signed off-diagonal pair amplitudes, and realignment singular values equal every product of Schmidt amplitudes. The fixed source is credited for the asserted identity."
+      },
+      "reading": {
+        "en": {
+          "statement": "For any normalized bipartite pure state with Schmidt probabilities $\\lambda_i$, the two trace norms satisfy $\\|\\rho^{T_A}\\|_1=\\|R(\\rho)\\|_1=(\\sum_i\\sqrt{\\lambda_i})^2$.",
+          "title": "Pure-state partial-transpose and realignment trace norms",
+          "value": "Equation 24 supplies a mathematical identity for the two trace norms used in the subsequent scalar estimate. The target retains the entire finite-dimensional pure-state identity."
+        },
+        "zh": {
+          "statement": "对任意归一化双体纯态，设 Schmidt 概率为 $\\lambda_i$，则 $\\|\\rho^{T_A}\\|_1=\\|R(\\rho)\\|_1=(\\sum_i\\sqrt{\\lambda_i})^2$.",
+          "title": "纯态偏转置与重排矩阵的迹范数",
+          "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
+        }
+      }
+    }
+  }
 }
