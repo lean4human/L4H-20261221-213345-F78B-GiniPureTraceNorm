@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A product state gives one for each norm. Equal amplitudes in a two-qubit Bell state give two for both, and zero amplitudes add zero singular values.",
+      "clause": "giniPureTraceNorm",
+      "conclusion": "Each trace norm is separately equated to the square of the sum of the nonnegative Schmidt amplitudes.",
+      "definitions": "The Gram matrices yield the squared Schmidt amplitudes. The two index permutations implement partial transpose over the first subsystem and realignment over the subsystem pairs.",
+      "dependencies": "In Schmidt bases the partial transpose has diagonal Schmidt probabilities and pairs of opposite eigenvalues given by products of amplitudes. Realignment has those products including diagonals as singular values.",
+      "hypotheses": "The coefficient matrix has unit sum of squared moduli. This gives unit trace for its branch density and normalizes the Schmidt probabilities.",
+      "nonvacuity": "A coefficient matrix with a single unit entry is a witness to normalization in every admitted dimension pair.",
+      "quantifiers": "The statement quantifies normalized finite-dimensional pure states with both local dimensions at least two, the dimensions in which Section III applies its entanglement bound.",
+      "scope_and_credit": "Equation 24 of Yang, Xu, Fei and Luo states the norm identities and expands the resulting square. The spectral argument verifying the identities is absent from that passage.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "41a09f98d182a12ad4578785fb329b7c07949c2854057a959aa5431ef45e897d",
+  "repository": "lean4human/L4H-20261221-213345-F78B-GiniPureTraceNorm",
+  "reviewer_operation": "site-review-69pGzj6c8KYAM2B-fQ9C7eZJy7ihssdDu-3RJohajRk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The statement quantifies normalized finite-dimensional pure states with both local dimensions at least two, the dimensions in which Section III applies its entanglement bound. The Gram matrices yield the squared Schmidt amplitudes. The two index permutations implement partial transpose over the first subsystem and realignment over the subsystem pairs. The coefficient matrix has unit sum of squared moduli. This gives unit trace for its branch density and normalizes the Schmidt probabilities. Each trace norm is separately equated to the square of the sum of the nonnegative Schmidt amplitudes. A product state gives one for each norm. Equal amplitudes in a two-qubit Bell state give two for both, and zero amplitudes add zero singular values.",
+  "source_digest": "c110c82df196c1458375ce2d5158c1fceb7f974511cfc659799ad0b22d2e4ca3",
+  "target_id": "proposition"
+}
